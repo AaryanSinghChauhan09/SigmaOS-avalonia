@@ -1,6 +1,6 @@
 ---
 name: sigmaos-avalonia-maintenance
-description: Maintain SigmaOS-avalonia (system): Avalonia UI cross-platform .NET GUI integration for SigmaOS
+description: "Maintain SigmaOS-avalonia (system): Avalonia UI cross-platform .NET GUI integration for SigmaOS"
 ---
 
 # SigmaOS-avalonia Maintenance & Parity Skill
