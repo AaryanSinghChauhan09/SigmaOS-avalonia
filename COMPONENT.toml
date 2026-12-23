@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-avalonia"
 version = "0.1.0"
-category = "platform"
+category = "Platform"
 description = "Avalonia UI cross-platform .NET GUI integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
